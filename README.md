@@ -1,2 +1,1 @@
-# Learning_01
-Learning React, Python
+#CPP Demo Programs for teaching students.
